@@ -1,0 +1,95 @@
+Kích thước dữ liệu gốc (343889, 84)
+Dòng trùng hoàn toàn bị loại 1
+        Số dòng bị loại
+Label                  
+Normal                1
+Số dòng sau khi bỏ trùng 343888
+Số giá trị vô cực 0
+Số luồng có Flow IAT Min âm 7798
+Số luồng có ít nhất một ô được đánh dấu 7798
+               Số ô mới thành NaN
+Flow Duration                   7
+Flow Byts/s                     2
+Flow Pkts/s                     7
+Flow IAT Mean                7798
+Flow IAT Std                 7798
+Flow IAT Max                 7798
+Flow IAT Min                 7798
+Fwd IAT Min                     1
+Bwd IAT Tot                     8
+Bwd IAT Mean                    8
+Bwd IAT Max                     8
+Bwd IAT Min                    12
+            Số luồng bị ảnh hưởng
+Label                            
+BFA                             1
+BOTNET                          0
+DDoS                            1
+DoS                            65
+Normal                       7728
+Probe                           3
+U2R                             0
+Web-Attack                      0
+Kích thước X (343888, 77)
+Tập         train  validation   test
+Label                               
+BFA           843         281    281
+BOTNET         98          33     33
+DDoS        74790       23576  23576
+DoS         32170       10723  10723
+Normal      41054       13685  13684
+Probe       58877       19626  19626
+U2R            10           4      3
+Web-Attack    115          38     39
+Tập           train  validation   test
+BinaryLabel                           
+Attack       166903       54281  54281
+Normal        41054       13685  13684
+            Số luồng  Tỷ lệ luồng (%)  Số nhóm
+Tập                                           
+train         207957            60.47   110755
+validation     67966            19.76    37046
+test           67965            19.76    37050
+stage1 — số cột sau biến đổi 67
+Cột hằng được loại ['Fwd PSH Flags', 'Fwd URG Flags', 'CWE Flag Count', 'ECE Flag Cnt', 'Fwd Byts/b Avg', 'Fwd Pkts/b Avg', 'Fwd Blk Rate Avg', 'Bwd Byts/b Avg', 'Bwd Pkts/b Avg', 'Bwd Blk Rate Avg', 'Init Fwd Win Byts', 'Fwd Seg Size Min']
+stage2 — số cột sau biến đổi 67
+Cột hằng được loại ['Fwd PSH Flags', 'Fwd URG Flags', 'CWE Flag Count', 'ECE Flag Cnt', 'Fwd Byts/b Avg', 'Fwd Pkts/b Avg', 'Fwd Blk Rate Avg', 'Bwd Byts/b Avg', 'Bwd Pkts/b Avg', 'Bwd Blk Rate Avg', 'Init Fwd Win Byts', 'Fwd Seg Size Min']
+stage1 độ sâu 12 số lá 82
+stage2 độ sâu 18 số lá 211
+            F1 Attack tầng 1  ...  Macro F1 toàn hệ thống
+validation           0.99966  ...                 0.94910
+test                 0.99974  ...                 0.85883
+
+[2 rows x 4 columns]
+TP, FP, FN, TN tầng 1 trên test [54271, 18, 10, 13666]
+               tp  fp  fn     tn  precision   recall       f1  support
+BFA           244  19  37  53981    0.92776  0.86833  0.89706      281
+BOTNET         33   0   0  54248    1.00000  1.00000  1.00000       33
+DDoS        23576   8   0  30697    0.99966  1.00000  0.99983    23576
+DoS         10719  16   4  43542    0.99851  0.99963  0.99907    10723
+Probe       19587  40  39  34615    0.99796  0.99801  0.99799    19626
+U2R             0   0   3  54278    0.00000  0.00000  0.00000        3
+Web-Attack     39   0   0  54242    1.00000  1.00000  1.00000       39
+inspect:11: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+inspect:14: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+if Pkt Len Max <= 30.5:
+    if Init Bwd Win Byts <= 29608:
+        ...
+    else:
+        ...
+else:
+    if Flow IAT Min <= 11.5:
+        ...
+    else:
+        ...
+     ccp_alphas  impurities
+0  0.000000e+00    0.001079
+1  1.194026e-07    0.001079
+2  3.994336e-07    0.001080
+3  5.706194e-07    0.001080
+4  8.477342e-07    0.001081
+Đã kiểm tra lưu và nạp lại stage1.
+Đã kiểm tra lưu và nạp lại stage2.
+            F1 Attack tầng 1  ROC AUC tầng 1  Macro F1 tầng 2  Macro F1 toàn hệ thống
+validation          0.999659        0.999051         0.937304                0.949105
+test                0.999742        0.999532         0.841992                0.858832
